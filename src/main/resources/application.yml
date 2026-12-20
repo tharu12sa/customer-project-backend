@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: http://localhost:3306/
+    url: jdbc:mysql://localhost:3306/customer_sv_db
     username: root
     password: Tharu12
 
