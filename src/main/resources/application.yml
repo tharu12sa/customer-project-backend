@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: http://localhost:3306/
+    username: root
+    password: Tharu12
+
+
+  jpa:
+    hibernate:
+      ddl-auto: update
